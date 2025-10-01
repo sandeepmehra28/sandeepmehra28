@@ -1,8 +1,7 @@
 # 💫 Hi 👋, I'm Sandeep Mehra
 
-Email Me 👉 ✉️ **sandeepmehra2259@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Android App Project (self)
+- 🔭 **I’m currently working on:** Android Project (self)
 - 🌱 **I’m currently learning:** Android App Development
 - 📫 **How to reach me:** sandeepmehra2259@gmail.com
 - 😄 **Pronouns:** Sandeep
